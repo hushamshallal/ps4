@@ -1,0 +1,303 @@
+import type { Game } from './types';
+
+export const GAMES_LIST: Game[] = [
+  // Hard 1
+  {
+    id: 1,
+    name: 'EA Sports FC 24',
+    imageUrl: 'https://www.venturegames.com.pk/cdn/shop/files/FC24.jpg?v=1704464260',
+    category: 'Hard 1',
+  },
+  {
+    id: 2,
+    name: 'Grand Theft Auto V',
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/en/thumb/a/a5/Grand_Theft_Auto_V.png/250px-Grand_Theft_Auto_V.png',
+    category: 'Hard 1',
+  },
+  {
+    id: 3,
+    name: 'It Takes Two',
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/en/a/aa/It_Takes_Two_cover_art.png',
+    category: 'Hard 1',
+  },
+  {
+    id: 4,
+    name: ' Spider-Man: Miles Morales',
+    imageUrl: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCNMOkaXu3XwgBR1O05-oyEXZJZtuk93-0UQ&s',
+    category: 'Hard 1',
+  },
+  {
+    id: 5,
+    name: 'Minecraft',
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/en/b/b6/Minecraft_2024_cover_art.png',
+    category: 'Hard 1',
+  },
+  {
+    id: 6,
+    name: 'eFootball 2025',
+    imageUrl: 'https://pictures-tanzania.jijistatic.com/6705374_NjIwLTM0OS1lYWU4NzMyNTkw.webp',
+    category: 'Hard 1',
+  },
+  {
+    id: 7,
+    name: 'The Last of Us Part I',
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/en/8/86/The_Last_of_Us_Part_I_cover.jpg',
+    category: 'Hard 1',
+  },
+  {
+    id: 8,
+    name: 'God of War (2018)',
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/en/a/a7/God_of_War_4_cover.jpg',
+    category: 'Hard 1',
+  },
+  {
+    id: 9,
+    name: 'Uncharted 4: A Thief\'s End',
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/en/1/1a/Uncharted_4_box_artwork.jpg',
+    category: 'Hard 1',
+  },
+  // Hard 2
+  {
+    id: 10,
+    name: 'Crash Bandicoot N. Sane Trilogy',
+    imageUrl: 'https://image.api.playstation.com/cdn/UP0002/CUSA07402_00/03ZtrPdjasIxzi8QrzOb2zCIHLMydFbh.png',
+    category: 'Hard 2',
+  },
+  {
+    id: 11,
+    name: 'Death Stranding',
+    imageUrl: 'https://m.media-amazon.com/images/M/MV5BOWQ2NGFkNjUtYTg1ZS00MTA2LWFlODEtZWU2NDQzOTFiYTQxXkEyXkFqcGc@._V1_.jpg',
+    category: 'Hard 2',
+  },
+  {
+    id: 12,
+    name: 'Elden Ring',
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/en/b/b9/Elden_Ring_Box_art.jpg',
+    category: 'Hard 2',
+  },
+  {
+    id: 13,
+    name: 'WWE 2K24',
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/en/c/c5/WWE_2K24_Standard_Cover.png',
+    category: 'Hard 2',
+  },
+  {
+    id: 14,
+    name: 'SnowRunner',
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/en/thumb/f/f4/SnowRunner_cover.jpg/250px-SnowRunner_cover.jpg',
+    category: 'Hard 2',
+  },
+  {
+    id: 15,
+    name: 'Resident Evil Village',
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/en/2/2c/Resident_Evil_Village.png',
+    category: 'Hard 2',
+  },
+  {
+    id: 16,
+    name: 'The Last of Us Part II',
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/en/4/4f/TLOU_P2_Box_Art_2.png',
+    category: 'Hard 2',
+  },
+  {
+    id: 17,
+    name: 'FIFA 14',
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/en/e/e3/FIFA_14.jpeg',
+    category: 'Hard 2',
+  },
+  {
+    id: 18,
+    name: 'Call of Duty: WWII',
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/en/1/18/Call_of_Duty_WWII_Cover_Art.jpg',
+    category: 'Hard 2',
+  },
+  // Hard 3
+  {
+    id: 19,
+    name: 'Batman: Arkham Knight',
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/en/6/6c/Batman_Arkham_Knight_Cover_Art.jpg',
+    category: 'Hard 3',
+  },
+  {
+    id: 20,
+    name: 'Bloodborne',
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/en/6/68/Bloodborne_Cover_Wallpaper.jpg',
+    category: 'Hard 3',
+  },
+  {
+    id: 21,
+    name: 'Dark Souls III',
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/en/b/bb/Dark_souls_3_cover_art.jpg',
+    category: 'Hard 3',
+  },
+  {
+    id: 22,
+    name: 'Detroit: Become Human',
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/en/e/ee/Detroit_Become_Human.jpg',
+    category: 'Hard 3',
+  },
+  {
+    id: 23,
+    name: 'EA Sports FC 25',
+    imageUrl: 'https://static-ca.gamestop.ca/images/products/791401/3max.jpg',
+    category: 'Hard 3',
+  },
+  {
+    id: 24,
+    name: 'Ghost of Tsushima',
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/en/b/b6/Ghost_of_Tsushima.jpg',
+    category: 'Hard 3',
+  },
+  {
+    id: 25,
+    name: 'PES 2018',
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/ar/c/c2/%D8%BA%D9%84%D8%A7%D9%81_%D8%A8%D9%8A%D8%B32018.png',
+    category: 'Hard 3',
+  },
+  {
+    id: 26,
+    name: 'Stray',
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/en/thumb/f/f1/Stray_cover_art.jpg/250px-Stray_cover_art.jpg',
+    category: 'Hard 3',
+  },
+  {
+    id: 27,
+    name: 'The Witcher 3: Wild Hunt',
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/en/thumb/0/0c/Witcher_3_cover_art.jpg/250px-Witcher_3_cover_art.jpg',
+    category: 'Hard 3',
+  },
+  {
+    id: 28,
+    name: 'Uncharted: The Nathan Drake Collection',
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/en/c/c9/Nathan_Drake_Collection_cover_art.png',
+    category: 'Hard 3',
+  },
+  {
+    id: 29,
+    name: 'Assassin\'s Creed Mirage',
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/en/thumb/2/23/Assassin%27s_Creed_Mirage_cover.jpeg/250px-Assassin%27s_Creed_Mirage_cover.jpeg',
+    category: 'Hard 3',
+  },
+  {
+    id: 30,
+    name: 'Call of Duty: Vanguard',
+    imageUrl: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2qMsMGVa-X5yfW71A1AH4yt8e9QQfgaf0sw&s',
+    category: 'Hard 3',
+  },
+  {
+    id: 31,
+    name: 'FIFA 17',
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/en/thumb/0/08/FIFA_17_cover.jpeg/250px-FIFA_17_cover.jpeg',
+    category: 'Hard 3',
+  },
+  {
+    id: 32,
+    name: 'Star Wars Jedi: Fallen Order',
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/en/1/13/Cover_art_of_Star_Wars_Jedi_Fallen_Order.jpg',
+    category: 'Hard 3',
+  },
+  {
+    id: 48,
+    name: 'Battlefield 1',
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/en/f/fc/Battlefield_1_cover_art.jpg',
+    category: 'Hard 3',
+  },
+  // Hard 4
+  {
+    id: 33,
+    name: 'Assassin\'s Creed Syndicate',
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/en/f/f2/Assassin%27s_Creed_Syndicate_cover.jpg',
+    category: 'Hard 4',
+  },
+  {
+    id: 34,
+    name: 'Call of Duty: Black Ops III',
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/en/b/b1/Black_Ops_3.jpg',
+    category: 'Hard 4',
+  },
+  {
+    id: 35,
+    name: 'Call of Duty: Ghosts',
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/en/9/9c/Call_of_duty_ghosts_box_art.jpg',
+    category: 'Hard 4',
+  },
+  {
+    id: 36,
+    name: 'Days Gone',
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/en/1/16/Days_Gone_cover_art.jpg',
+    category: 'Hard 4',
+  },
+  {
+    id: 37,
+    name: 'Devil May Cry 5',
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/en/c/cb/Devil_May_Cry_5.jpg',
+    category: 'Hard 4',
+  },
+  {
+    id: 38,
+    name: 'Just Cause 4',
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/en/0/0f/Just_Cause_4_cover.jpg',
+    category: 'Hard 4',
+  },
+  {
+    id: 39,
+    name: 'Red Dead Redemption 2',
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/en/4/44/Red_Dead_Redemption_II.jpg',
+    category: 'Hard 4',
+  },
+  // Hard 5
+  {
+    id: 40,
+    name: 'eFootball 2023',
+    imageUrl: 'https://www.konami.com/kde_cms/eu_publish/uploads/2023_visual_fix-600x338.jpg',
+    category: 'Hard 5',
+  },
+  {
+    id: 41,
+    name: 'God of War III Remastered',
+    imageUrl: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTG67LoViHetbJecPZ0xBRRC4CQmmYqetwY5A&s',
+    category: 'Hard 5',
+  },
+  {
+    id: 42,
+    name: 'God of War Ragnarök',
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/en/e/ee/God_of_War_Ragnar%C3%B6k_cover.jpg',
+    category: 'Hard 5',
+  },
+  {
+    id: 43,
+    name: 'GTA: San Andreas - Definitive',
+    imageUrl: 'https://image.idntimes.com/post/20230411/images-2023-04-11t224541668-ae798b876c684b976a4ca567b6fe9a71-41ded269f299b6d52590338c6f5a9a8c.jpeg',
+    category: 'Hard 5',
+  },
+  {
+    id: 44,
+    name: 'Marvel\'s Spider-Man',
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/en/e/e1/Spider-Man_PS4_cover.jpg',
+    category: 'Hard 5',
+  },
+  {
+    id: 45,
+    name: 'Marvel\'s Avengers',
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/en/c/c0/Avengers_2020_cover_art.png',
+    category: 'Hard 5',
+  },
+  {
+    id: 46,
+    name: 'Mortal Kombat 11',
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/en/thumb/7/7e/Mortal_Kombat_11_cover_art.png/250px-Mortal_Kombat_11_cover_art.png',
+    category: 'Hard 5',
+  },
+  {
+    id: 47,
+    name: 'PES 2021 Season Update',
+    imageUrl: 'https://m.media-amazon.com/images/I/91aM00v2IGL.jpg',
+    category: 'Hard 5',
+  },
+  {
+    id: 49,
+    name: 'eFootball 2024',
+    imageUrl: 'https://kupatana.com/api/v1/filestorage/image/large/af544c6aef0f93081ebff122399358f8.jpeg',
+    category: 'Hard 5',
+  }
+];
