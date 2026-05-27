@@ -29,13 +29,13 @@ export const GAMES_LIST: Game[] = [
   {
     id: 5,
     name: 'Minecraft',
-    imageUrl: 'https://upload.wikimedia.org/wikipedia/en/b/b6/Minecraft_2024_cover_art.png',
+    imageUrl: 'https://m.media-amazon.com/images/I/61EYfraWbsL._AC_UF1000,1000_QL80_.jpg',
     category: 'Hard 1',
   },
   {
     id: 6,
     name: 'eFootball 2025',
-    imageUrl: 'https://pictures-tanzania.jijistatic.com/6705374_NjIwLTM0OS1lYWU4NzMyNTkw.webp',
+    imageUrl: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-f3-WFxYbp2oRfNWAuSfW3gOO9ElhGD2exQ&s',
     category: 'Hard 1',
   },
   {
@@ -54,6 +54,12 @@ export const GAMES_LIST: Game[] = [
     id: 9,
     name: 'Uncharted 4: A Thief\'s End',
     imageUrl: 'https://upload.wikimedia.org/wikipedia/en/1/1a/Uncharted_4_box_artwork.jpg',
+    category: 'Hard 1',
+  },
+  {
+    id: 50,
+    name: 'Middle-Earth: Shadow of Mordor',
+    imageUrl: 'https://evergame.co.uk/image/cache/catalog/PS4/Shadow_of_Mordor_pshits-637x637.jpg',
     category: 'Hard 1',
   },
   // Hard 2
@@ -97,12 +103,6 @@ export const GAMES_LIST: Game[] = [
     id: 16,
     name: 'The Last of Us Part II',
     imageUrl: 'https://upload.wikimedia.org/wikipedia/en/4/4f/TLOU_P2_Box_Art_2.png',
-    category: 'Hard 2',
-  },
-  {
-    id: 17,
-    name: 'FIFA 14',
-    imageUrl: 'https://upload.wikimedia.org/wikipedia/en/e/e3/FIFA_14.jpeg',
     category: 'Hard 2',
   },
   {
@@ -185,9 +185,27 @@ export const GAMES_LIST: Game[] = [
     category: 'Hard 3',
   },
   {
-    id: 31,
-    name: 'FIFA 17',
-    imageUrl: 'https://upload.wikimedia.org/wikipedia/en/thumb/0/08/FIFA_17_cover.jpeg/250px-FIFA_17_cover.jpeg',
+    id: 51,
+    name: 'PES 2026',
+    imageUrl: 'https://i.ebayimg.com/images/g/v4cAAeSwSYlphaS~/s-l1200.jpg',
+    category: 'Hard 3',
+  },
+  {
+    id: 52,
+    name: 'Call of Duty: Black Ops 6',
+    imageUrl: 'https://lookagain.scene7.com/is/image/OttoUK/600w/PS4-Call-of-Duty-Black-Ops-6-(18+)-by-PS4~54E682FRSP.jpg',
+    category: 'Hard 3',
+  },
+  {
+    id: 53,
+    name: 'EA Sports FC 26',
+    imageUrl: 'https://m.media-amazon.com/images/I/81je3W1AiTL._AC_UF1000,1000_QL80_.jpg',
+    category: 'Hard 3',
+  },
+  {
+    id: 54,
+    name: 'Far Cry 4',
+    imageUrl: 'https://image.api.playstation.com/cdn/UP0001/CUSA00496_00/HmQCYexmTfdsfDQnf3L6vux2ulWX75Zt.png?w=440',
     category: 'Hard 3',
   },
   {
